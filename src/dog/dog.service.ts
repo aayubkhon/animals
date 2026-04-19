@@ -2,10 +2,13 @@ import { Injectable } from '@nestjs/common';
 
 @Injectable()
 export class DogService {
-      getHello(): string {
+  public    getHello(): string {
     return 'WOW -WOW!';
   }
-        introduce(): string {
+     public   introduce(): string {
     return 'My name is REX!';
+  }
+     public  modifyDetail(): string {
+    return 'Successfully modified!';
   }
 }
